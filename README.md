@@ -52,4 +52,23 @@ esto con el objetivo de no depender ni de mayusculas ni minúsculas. Posteriorme
 
 ## Captura salida consola tercer ejercicio
 
-![alt text](image-3.png)
+![alt text](image-5.png)
+
+## Tabla de evidencias requeridas
+
+![alt text](image-6.png)
+
+## Conclusion 1
+Tanto las pilas como las colas poseen diferentes reglas para trabajar con datos de acuerdo con el orden en el que
+estos serán procesados, esto se pudo reflejar en los ejercicios de ordenamiento y el palíndromo, pues
+el orden de salida y entrada es el que determina la correción del resultado.
+
+## Conclusion 2
+Ambas estructuras dinámicas lineales ofrecen una gran efectividad al tener una complejidad constante O(1) en casi
+todos sus métodos, de esta forma son ideales en algoritmos que requieren trabajar con manejo de secuencias como 
+verificar signos de forma secuencial, entre otros.
+
+## Conclusion 3
+Las aplicaciones de estas estructuras no se limitan únicamente a lo académico, pues son usadas igualmente en compiladores, 
+en gestión de procesos por parte de sistemas operativos (como por ejemplo las rutas de carpetas en archivos) y en próximos
+algoritmos de búsqueda/recorrido en grafos.
